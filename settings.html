@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Setting Page E-Commerce</title>
+    <link rel="stylesheet" href="settings.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section>
+      <div class="head">
+        <h1>Admin Panel</h1>
+        <nav>
+          <div class="nav-left">
+            <a href="dashboard.html"
+              ><i class="fas fa-tachometer-alt"></i> Dashboard</a
+            >
+            <a href="products.html"><i class="fas fa-box-open"></i> Products</a>
+            <a href="categories.html"><i class="fas fa-list"></i> Categories</a>
+            <a href="orders.html"
+              ><i class="fas fa-shopping-cart"></i> Orders</a
+            >
+            <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+          </div>
+          <div class="nav-right">
+            <i
+              class="fas fa-right-from-bracket"
+              id="icon"
+              onclick="LogOut()"
+            ></i>
+            Logout
+          </div>
+        </nav>
+      </div>
+    </section>
+
+    <section>
+      <h1 class="setting">Settings</h1>
+      <p class="managesetting">Manage your store settings and preferences</p>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h3 class="store">Store Information</h3>
+        <p class="info">Basic information about your store</p>
+        <label for="StoreName">Store Name</label>
+        <br />
+        <input type="text" class="mystore" id="storeinput" />
+        <div class="form-row">
+          <label for="StoreEmail" class="storeemail">Store Email</label>
+          <input type="text" class="email" id="storeemail" />
+        </div>
+
+        <div class="form-row">
+          <label for="StorePrice" class="price1">Store Phone</label>
+          <input type="text" class="price" id="phone" />
+        </div>
+
+        <label for="StoreAddress" class="address">Store Address</label>
+        <br />
+        <textarea class="text" id="text"></textarea>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap1">
+        <h3 class="prciefees">Pricing & Fees</h3>
+        <p class="prcietax">Configure pricing, taxes, and shipping</p>
+        <div class="form-row1">
+          <div class="form-group1">
+            <label for="Currency" class="currency">Currency</label>
+            <input type="text" class="currency1" id="currency" />
+          </div>
+
+          <div class="form-group1">
+            <label for="TextRate" class="textrate">Text Rate (%)</label>
+            <input
+              type="number"
+              class="textrate1"
+              min="0"
+              step="0.1"
+              id="textrate"
+            />
+          </div>
+
+          <div class="form-group1">
+            <label for="ShippingFee" class="shippingfee"
+              >Shipping Fee ($)</label
+            >
+            <input
+              type="number"
+              class="shippingfee1"
+              min="0"
+              step="0.01"
+              id="shippingfees"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap2">
+        <h3 class="notification">Notifications</h3>
+        <p class="managenoti">Manage your notification preferences</p>
+
+        <div class="switch-container">
+          <div>
+            <h4 class="emailnoti">Email Notifications</h4>
+            <p class="reciveemail">Receive email updates about your store</p>
+          </div>
+          <label class="switch">
+            <input type="checkbox" checked />
+            <span class="slider round"></span>
+          </label>
+        </div>
+
+        <hr class="hr" />
+
+        <div class="switch-container">
+          <div>
+            <h4 class="ordernoti">Order Notifications</h4>
+            <p class="newnoti">Get notified when new orders are placed</p>
+          </div>
+          <label class="switch">
+            <input type="checkbox" checked />
+            <span class="slider round"></span>
+          </label>
+        </div>
+
+        <hr class="hr" />
+
+        <div class="switch-container">
+          <div>
+            <h4 class="alerts">Low Stock Alerts</h4>
+            <p class="recivealerts">
+              Receive alerts when products are low in stock
+            </p>
+          </div>
+          <label class="switch">
+            <input type="checkbox" />
+            <span class="slider round"></span>
+          </label>
+        </div>
+      </div>
+    </section>
+    <button class="btn" onclick="SaveSettings()">Save Setting</button>
+    <button class="btn1">Reset to Defaults</button>
+    <script src="commonscript.js"></script>
+    <script src="settings.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  </body>
+</html>

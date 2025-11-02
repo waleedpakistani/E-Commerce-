@@ -1,0 +1,303 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.head {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  border-bottom: 1px solid #ccc;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+body {
+  margin: 0;
+  padding-top: 60px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.head h1 {
+  margin-top: 15px;
+  font-size: 16px;
+  margin-left: 60px;
+  white-space: nowrap;
+  color: #333;
+}
+
+.nav-left,
+.nav-right {
+  justify-content: flex-start;
+  gap: 10px;
+  width: 45%;
+  margin-left: 55%;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 4px;
+
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+nav a:hover {
+  background-color: #f0f0f0;
+  color: #333;
+}
+.product {
+  margin-left: 90px;
+  margin-top: 60px;
+}
+
+.filter-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-left: 90px;
+  margin-top: 10px;
+}
+
+.search-group,
+.category-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.searchlabel,
+.category {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.search {
+  margin-top: 3px;
+  width: 270px;
+  padding: 7px;
+  border-radius: 5px;
+  border: 1px solid #dcdee1;
+  box-sizing: border-box;
+}
+
+.category-select {
+  margin-top: 3px;
+  padding: 7px;
+  width: 100px;
+  border-radius: 5px;
+  border: 1px solid #dcdee1;
+  background-color: white;
+}
+.pricesort {
+  margin-left: 200px;
+  font-weight: bold;
+  font-size: 14px;
+}
+.price-select {
+  margin-left: 200px;
+  padding: 7px;
+  width: 150px;
+  border-radius: 5px;
+  border: 1px solid #dcdee1;
+  background-color: white;
+}
+.btn {
+  margin-left: 70px;
+  margin-top: 15px;
+  background-color: black;
+  color: white;
+  padding: 9px 16px;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+.btn1 {
+  margin-top: 15px;
+  background-color: hwb(0 89.8% 10.2%);
+  border: 1px solid hwb(0 89.8% 10.2%);
+  padding: 9px 16px;
+  border-radius: 10px;
+  color: black;
+  font-weight: bold;
+}
+.flex-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px 60px;
+  flex-wrap: wrap;
+}
+
+.wrap {
+  background-color: white;
+  padding: 30px;
+  width: 360px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+  border: 1px solid #dcdee1;
+  height: 430px;
+}
+
+.shirtname {
+  margin-top: -10px;
+  font-size: 16px;
+}
+
+.image {
+  width: 295px;
+  height: 250px;
+  border-radius: 10px;
+}
+
+.product-price {
+  font-size: 16px;
+}
+
+.category-name {
+  margin-left: 80%;
+  color: gray;
+  font-size: 14px;
+  margin-top: -35px;
+  font-weight: 300;
+}
+.category-name1 {
+  margin-left: 70%;
+  color: gray;
+  font-size: 14px;
+  margin-top: -35px;
+  font-weight: 300;
+}
+
+.detail {
+  display: inline-block;
+  margin-top: 30px;
+  font-weight: 300;
+  font-size: 14px;
+  border-bottom: 1px solid black;
+  cursor: pointer;
+}
+
+#button,
+#button1,
+#button2 {
+  position: relative;
+  margin-left: 63%;
+  background-color: black;
+  color: white;
+  padding: 7px 18px;
+  border-radius: 5px;
+  border: 1px solid black;
+  cursor: pointer;
+  top: -25px;
+}
+
+.flex-container1 {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  padding: 30px 0;
+  flex-wrap: wrap;
+  max-width: 800px;
+  margin: 0 auto;
+  margin-left: 50px;
+}
+
+.wrap2 {
+  background-color: white;
+  padding: 30px;
+  width: 360px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+  border: 1px solid #dcdee1;
+  height: 430px;
+  margin-left: 60px;
+}
+
+.wrap1 {
+  background-color: white;
+  padding: 30px;
+  width: 360px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+  border: 1px solid #dcdee1;
+  height: 430px;
+  margin-left: 36%;
+  margin-top: -428px;
+}
+
+.shirtname {
+  margin-top: -10px;
+  font-size: 16px;
+}
+
+.image {
+  width: 295px;
+  height: 250px;
+  border-radius: 10px;
+}
+
+.product-price {
+  font-size: 16px;
+}
+
+.category-name {
+  margin-left: 83%;
+  color: gray;
+  font-size: 14px;
+  margin-top: -35px;
+  font-weight: 300;
+}
+.category-name1 {
+  margin-left: 83%;
+  color: gray;
+  font-size: 14px;
+  margin-top: -35px;
+  font-weight: 300;
+}
+
+.detail {
+  display: inline-block;
+  margin-top: 30px;
+  font-weight: 300;
+  font-size: 14px;
+  border-bottom: 1px solid black;
+  cursor: pointer;
+}
+
+#button,
+#button1,
+#button2 {
+  position: relative;
+  margin-left: 63%;
+  background-color: black;
+  color: white;
+  padding: 7px 18px;
+  border-radius: 5px;
+  border: 1px solid black;
+  cursor: pointer;
+  top: -25px;
+}

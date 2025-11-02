@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to Customer Details</title>
+    <link rel="stylesheet" href="customerdetail.css" />
+  </head>
+  <body>
+    <section>
+      <div class="head">
+        <h1>Acme Store</h1>
+        <nav>
+          <div class="nav-left">
+            <a href="mainproducts.html">Products</a>
+
+            <a href="cart.html">Cart(0)</a>
+            <a href="order.html">Orders</a>
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="maincreate.html" id="createLink">Create Account</a>
+            <a href="#" id="logoutLink" style="display: none" onclick="logout()"
+              >Logout</a
+            >
+          </div>
+        </nav>
+      </div>
+    </section>
+    <section>
+      <h1>Order #8a817c5b</h1>
+      <!-- <p class="date"></p>
+      <p class="items">Items</p>
+      <p class="product">Everyday Tee x 1</p>
+      <p class="price">$24.50</p>
+      <hr class="hr" /> -->
+      <p class="totalprice">Total</p>
+      <!-- <p class="price">$24.50</p> -->
+    </section>
+    <section>
+      <div id="productList" class="product-list"></div>
+    </section>
+  </body>
+  <script src="maincreate.js"></script>
+  <script src="customer.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</html>

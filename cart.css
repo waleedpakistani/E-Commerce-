@@ -1,0 +1,158 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.head {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  border-bottom: 1px solid #ccc;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+body {
+  margin: 0;
+  padding-top: 60px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.head h1 {
+  margin-top: 15px;
+  font-size: 16px;
+  margin-left: 60px;
+  white-space: nowrap;
+  color: #333;
+}
+
+.nav-left,
+.nav-right {
+  justify-content: flex-start;
+  gap: 10px;
+  width: 45%;
+  margin-left: 55%;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 4px;
+
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+nav a:hover {
+  background-color: #f0f0f0;
+  color: #333;
+}
+h1 {
+  margin-left: 90px;
+  margin-top: 60px;
+  font-size: 22px;
+}
+#continue {
+  margin-left: 0px;
+  margin-top: 20px;
+}
+p {
+  margin-left: 90px;
+  color: gray;
+  font-size: 16px;
+}
+#container {
+  background-color: white;
+  padding: 30px;
+  margin-left: 90px;
+  width: 85%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+  border: 1px solid #dcdee1;
+  height: 80px;
+}
+#productname {
+  margin-top: -10px;
+  font-size: 16px;
+  font-weight: 550;
+}
+#price {
+  font-size: 14px;
+  margin-left: 0px;
+  margin-top: -8px;
+  font-weight: 400;
+}
+.textrate {
+  position: relative;
+  margin-left: 85%;
+  width: 60px;
+  height: 35px;
+  top: -50px;
+  border-radius: 10px;
+  border: 1px solid #dcdee1;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+#btn {
+  position: relative;
+  top: -85px;
+  border-radius: 10px;
+  color: black;
+  padding: 8px 18px;
+  border: 1px solid rgb(233, 229, 229);
+  margin-left: 92%;
+}
+#hr {
+  width: 84%;
+  color: rgb(247, 247, 247);
+  margin-top: 20px;
+}
+#total {
+  margin-left: 90px;
+  font-weight: 550;
+}
+#subprice {
+  margin-left: 88%;
+  margin-top: -40px;
+  font-size: 17px;
+  color: black;
+  font-weight: bold;
+}
+#btn1 {
+  margin-left: 90px;
+  color: white;
+  background-color: black;
+  padding: 10px 44px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 1px solid black;
+  font-weight: bold;
+}
+.text {
+  margin-top: -35px;
+}
+#continue {
+  margin-left: 130px;
+}

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Categories E-Commerce Page</title>
+    <link rel="stylesheet" href="categories.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header Section -->
+    <section>
+      <div class="head">
+        <h1>Admin Panel</h1>
+        <nav>
+          <div class="nav-left">
+            <a href="dashboard.html"
+              ><i class="fas fa-tachometer-alt"></i> Dashboard</a
+            >
+            <a href="products.html"><i class="fas fa-box-open"></i> Products</a>
+            <a href="categories.html"><i class="fas fa-list"></i> Categories</a>
+            <a href="orders.html"
+              ><i class="fas fa-shopping-cart"></i> Orders</a
+            >
+            <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+          </div>
+          <div class="nav-right">
+            <i
+              class="fas fa-right-from-bracket"
+              id="icon"
+              onclick="LogOut()"
+            ></i>
+            Logout
+          </div>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Categories Heading -->
+    <section>
+      <h1 class="category-heading">Categories</h1>
+      <p class="category-para">Organize your products into categories</p>
+      <button id="btn" onclick="openPopup()">
+        <i class="fas fa-plus"></i> Add Categories
+      </button>
+    </section>
+
+    <!-- Popup Modal for Add Category -->
+    <div id="popup" class="popup-overlay" style="display: none">
+      <div class="popup-box">
+        <span class="popup-close" onclick="closePopup()">&times;</span>
+        <h2>Add New Category</h2>
+        <p>Create a new category to organize your products</p>
+
+        <label>Category Name:</label>
+        <input
+          type="text"
+          id="categoryName"
+          placeholder="Enter category name"
+        />
+
+        <label>Description:</label>
+        <textarea
+          id="categoryDescription"
+          placeholder="Enter category description"
+        ></textarea>
+
+        <label for="Status">Status:</label>
+        <select id="status-dropdown">
+          <option value="">Select Status</option>
+          <option value="active">Active</option>
+          <option value="inactive">Inactive</option>
+        </select>
+
+        <div class="popup-buttons">
+          <button onclick="createCategory()">Create Category</button>
+          <button onclick="closePopup()">Cancel</button>
+        </div>
+      </div>
+    </div>
+    <!-- Edit Category Popup -->
+
+    <div id="editPopup" class="popup-overlay" style="display: none">
+      <div class="popup-box">
+        <span class="popup-close" onclick="closeEditPopup()">&times;</span>
+        <h2>Edit Category</h2>
+        <p>Update category details</p>
+
+        <label for="editCategoryName">Category Name:</label>
+        <input
+          type="text"
+          id="editCategoryName"
+          placeholder="Enter category name"
+        />
+
+        <label for="editCategoryDescription">Description:</label>
+        <textarea
+          id="editCategoryDescription"
+          placeholder="Enter description"
+        ></textarea>
+
+        <label for="Status">Status:</label>
+        <select id="status-dropdown">
+          <option value="">Select Status</option>
+          <option value="active">Active</option>
+          <option value="inactive">Inactive</option>
+        </select>
+
+        <div class="popup-buttons">
+          <button onclick="UpdateCategory()">Update Category</button>
+          <button onclick="closeEditPopup()">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Categories Table -->
+    <section>
+      <div class="wrap">
+        <div class="search-container">
+          <i class="fas fa-search" id="searchicon"></i>
+          <input
+            type="text"
+            id="searchInput"
+            class="producttext"
+            placeholder="Search products..."
+            onkeyup="searchCategory()"
+          />
+        </div>
+
+        <table class="product-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Description</th>
+              <th>Products</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="categoryList"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="commonscript.js"></script>
+    <script src="category.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+  </body>
+</html>

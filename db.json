@@ -1,0 +1,125 @@
+{
+  "users": [
+    {
+      "id": "91b3",
+      "name": "Waleed Ahmad",
+      "email": "waleedahmadpakistani@gmail.com",
+      "password": "12345678"
+    },
+    {
+      "id": "6a8d",
+      "name": "Azeem Haider",
+      "email": "azeemhaider@gmail.com",
+      "password": "12345"
+    }
+  ],
+  "category": [
+    {
+      "id": "98cc",
+      "userId": "91b3",
+      "categoryName": "Home & Garden",
+      "categoryDescription": "Home decor and garden supplies",
+      "status": "active"
+    },
+    {
+      "id": "1c0f",
+      "userId": "91b3",
+      "categoryName": "Footwear",
+      "categoryDescription": "Shoes and sandells",
+      "status": "active"
+    },
+    {
+      "id": "c179",
+      "userId": "91b3",
+      "categoryName": "Sports & oudoors",
+      "categoryDescription": "Sports equipment and outdoor gear",
+      "status": "inactive"
+    },
+    {
+      "id": "b55d",
+      "userId": "91b3",
+      "categoryName": "Clothing",
+      "categoryDescription": "Apparel and fashion items",
+      "status": "active"
+    }
+  ],
+  "products": [
+    {
+      "id": "a135",
+      "userId": "91b3",
+      "categoryId": "98cc",
+      "productTitle": "Home & Garden",
+      "productDescription": "Home decor and garden supplies",
+      "price": 4000,
+      "discount": 0,
+      "producturl": "https://picsum.photos/200"
+    },
+    {
+      "id": "6501",
+      "userId": "91b3",
+      "categoryId": "b55d",
+      "productTitle": "Clothing",
+      "productDescription": "Apparel and fashion items",
+      "price": 5000,
+      "discount": 400,
+      "producturl": "https://picsum.photos/200"
+    },
+    {
+      "id": "005a",
+      "userId": "91b3",
+      "categoryId": "b55d",
+      "productTitle": "Jacket",
+      "productDescription": "Jacket best combination of winter for all men.",
+      "price": 10000,
+      "discount": 0,
+      "producturl": "https://picsum.photos/200"
+    }
+  ],
+  "settings": [
+    {
+      "id": "a90c",
+      "userId": "91b3",
+      "storeinput": "My E-Commerce Store",
+      "storeemail": "admin@store.com",
+      "phone": "+1 (555) 123-4567",
+      "text": "123 Main St, City, State 12345",
+      "currency": "USD",
+      "textrate": "8.5",
+      "shippingfees": "9.99"
+    }
+  ],
+  "customers": [
+    {
+      "id": "f34c",
+      "email": "waleed@gmail.com",
+      "password": "12345678"
+    },
+    {
+      "id": "af64",
+      "email": "MusaHaider@gmail.com",
+      "password": "123456"
+    }
+  ],
+  "cart": [
+    {
+      "id": "5fcf",
+      "customerId": "f34c",
+      "productId": "a135",
+      "quantity": 1
+    }
+  ],
+  "orders": [
+    {
+      "id": "9ce5",
+      "status": "pending",
+      "customerId": "f34c",
+      "customername": "Waleed Ahmad",
+      "customeraddress": "Bahria Town",
+      "customercity": "Lahore",
+      "customercountry": "Pakistan",
+      "customercode": "12345",
+      "formattedDate": "26/10/25",
+      "products": ["a135"]
+    }
+  ]
+}

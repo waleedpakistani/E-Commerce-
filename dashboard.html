@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to E-Commerce Website</title>
+    <link rel="stylesheet" href="dashboard.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section>
+      <div class="head">
+        <h1>Admin Panel</h1>
+        <nav>
+          <div class="nav-left">
+            <a href="dashboard.html"
+              ><i class="fas fa-tachometer-alt"></i> Dashboard</a
+            >
+            <a href="products.html"><i class="fas fa-box-open"></i> Products</a>
+            <a href="categories.html"><i class="fas fa-list"></i> Categories</a>
+            <a href="orders.html"
+              ><i class="fas fa-shopping-cart"></i> Orders</a
+            >
+            <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+          </div>
+          <div class="nav-right">
+            <i
+              class="fas fa-right-from-bracket"
+              id="icon"
+              onclick="LogOut()"
+            ></i>
+            Logout
+          </div>
+        </nav>
+      </div>
+    </section>
+
+    <section>
+      <h1 class="heading">Dashboard</h1>
+      <p class="admin-para">Welcome to your e-commerce admin panel</p>
+      <div class="wrap">
+        <p class="product">Total Products</p>
+        <i class="fas fa-box" id="box"></i>
+        <h3 class="price">0</h3>
+        <p class="discount">+12% from last month</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap1">
+        <p class="orders">Orders</p>
+        <i class="fas fa-shopping-cart" id="order-icon"></i>
+
+        <h3 class="price1">0</h3>
+        <p class="discount">+8% from last month</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap2">
+        <p class="categories">Categories</p>
+        <i class="fas fa-tags" id="category-icon"></i>
+
+        <h3 class="category1">0</h3>
+        <p class="discount1">3 new this month</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap3">
+        <p class="revenue">Revenue</p>
+        <i class="fas fa-dollar-sign" id="revenue-icon"></i>
+
+        <h3 class="revenue2">$0</h3>
+        <p class="discount2">+23% from last month</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h1 class="main">Quick Actions</h1>
+        <div class="child">
+          <i class="fas fa-box" id="producticon"></i>
+          <h3 class="add">Add Product</h3>
+          <p class="newproduct">Create a new product listing</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="child1">
+        <i class="fas fa-shopping-cart" id="ordericon"></i>
+        <h3 class="add1">View Orders</h3>
+        <p class="manageorder">Manage Customer Orders</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="child2">
+        <i class="fas fa-tags" id="categoryicon"></i>
+        <h3 class="add2">Categories</h3>
+        <p class="organizecategory">Organize your products</p>
+      </div>
+    </section>
+    <script src="commonscript.js"></script>
+    <script src="dashboard.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+  </body>
+</html>

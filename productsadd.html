@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products Add E-Commerce Page</title>
+    <link rel="stylesheet" href="productsadd.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section>
+      <div class="head">
+        <h1>Admin Panel</h1>
+        <nav>
+          <div class="nav-left">
+            <a href="dashboard.html"
+              ><i class="fas fa-tachometer-alt"></i> Dashboard</a
+            >
+            <a href="products.html"><i class="fas fa-box-open"></i> Products</a>
+            <a href="categories.html"><i class="fas fa-list"></i> Categories</a>
+            <a href="orders.html"
+              ><i class="fas fa-shopping-cart"></i> Orders</a
+            >
+            <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+          </div>
+          <div class="nav-right">
+            <a href="logout.html"
+              ><i class="fas fa-right-from-bracket"></i> Logout</a
+            >
+          </div>
+        </nav>
+      </div>
+    </section>
+
+    <section class="product-section">
+      <h1 class="product">Add New Product</h1>
+      <p class="product-text">Create a new product listing</p>
+      <a href="products.html">
+        <i class="fas fa-arrow-left" id="arrow-icon"></i>
+      </a>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <label for="producttitle">Product Title</label>
+        <input
+          type="text"
+          id="producttitle"
+          placeholder="Enter product title"
+        />
+
+        <label for="productdescription">Description</label>
+        <textarea
+          id="productdescription"
+          placeholder="Enter product description"
+        ></textarea>
+
+        <div class="row">
+          <div>
+            <label for="price">Price ($)</label>
+            <input type="number" id="price" placeholder="Enter price" min="0" />
+          </div>
+          <div>
+            <label for="discount"
+              >Discount Price ($)
+              <span class="optional">(optional)</span></label
+            >
+            <input
+              type="number"
+              id="discount"
+              placeholder="Enter discount"
+              min="0"
+              max="100"
+            />
+          </div>
+        </div>
+        <label for="Category">Category</label>
+        <select id="categorySelect">
+          <option value="Category">Select a category</option>
+        </select>
+
+        <label for="producturl" style="margin-top: 20px">Product URL</label>
+        <input type="url" id="producturl" placeholder="Enter product URL" />
+        <p class="urlpaste">Paste the URL of your product image</p>
+
+        <button class="create" onclick="CreateProduct()">Create Product</button>
+        <button class="cancel" onclick="CancelProduct()">Cancel</button>
+      </div>
+    </section>
+
+    <script src="productadd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+  </body>
+</html>

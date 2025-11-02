@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to Products Page</title>
+    <link rel="stylesheet" href="mainproducts.css" />
+  </head>
+  <body>
+    <section>
+      <div class="head">
+        <h1>Acme Store</h1>
+        <nav>
+          <div class="nav-left">
+            <a href="mainproducts.html">Products</a>
+
+            <a href="cart.html" id="cartlink">Cart(0)</a>
+            <a href="order.html">Orders</a>
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="maincreate.html" id="createLink">Create Account</a>
+            <a href="#" id="logoutLink" style="display: none" onclick="logout()"
+              >Logout</a
+            >
+          </div>
+        </nav>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="product">Products</h2>
+
+      <div class="filter-container">
+        <div class="search-group">
+          <label for="Search" class="searchlabel">Search</label><br />
+          <input type="text" class="search" placeholder="Search products..." />
+        </div>
+
+        <div class="category-group">
+          <label for="Category" class="category">Category</label><br />
+          <select id="categorySelect" class="category-select">
+            <!-- <option value="All">All</option> -->
+            <!-- <option value="Shoes">Shoes</option>
+            <option value="Apparel">Apparel</option>
+            <option value="Accessories">Accessories</option> -->
+          </select>
+        </div>
+
+        <div class="sort-price">
+          <label for="PriceGroup" class="pricesort">Sort</label><br />
+          <select id="priceSelect" class="price-select">
+            <option value="asc">Price: Low to High</option>
+            <option value="desc">Price: High to Low</option>
+          </select>
+        </div>
+
+        <div class="buttons">
+          <button class="btn">Apply</button>
+          <button class="btn1">Clear</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div id="productList" class="product-list"></div>
+    </section>
+    <script src="maincreate.js"></script>
+    <script src="mainproduct.js"></script>
+    <script src="addtocart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  </body>
+</html>

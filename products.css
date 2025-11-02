@@ -1,0 +1,327 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fcfcfc;
+}
+.head {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  border-bottom: 1px solid #ccc;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+body {
+  margin: 0;
+  padding-top: 60px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.head h1 {
+  margin: 0;
+  font-size: 16px;
+  margin-right: 20px;
+  white-space: nowrap;
+  color: #333;
+}
+
+.nav-left {
+  display: flex;
+  gap: 10px;
+  width: 50%;
+}
+
+.nav-right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 50%;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+nav a i {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 6px;
+  font-size: 14px;
+  margin-top: -3px;
+}
+
+nav a:hover {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+nav a.dashboard-active {
+  background-color: #f0f0f0;
+  color: #333;
+}
+.content {
+  margin-left: 30px;
+  margin-top: 50px;
+}
+#btn {
+  position: relative;
+  left: 85%;
+  top: -35px;
+  background-color: hsl(222.6, 67.1%, 45.3%);
+  border: 1px solid blue;
+  color: white;
+  cursor: pointer;
+  padding: 10px 24px;
+  border-radius: 5px;
+}
+#btn:hover {
+  background-color: hsl(223, 82%, 53%);
+}
+.productpara {
+  margin-top: -50px;
+  color: gray;
+  margin-left: 30px;
+}
+.wrap {
+  background-color: white;
+  padding: 30px;
+  margin: 30px;
+  width: 94%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+  margin-top: 50px;
+  border: 1px solid #dcdee1;
+}
+.search-container {
+  margin-top: 20px;
+  position: relative;
+  width: 100%;
+}
+
+#searchicon {
+  position: absolute;
+  top: 50%;
+  left: 8px;
+  transform: translateY(-50%);
+  color: gray;
+  pointer-events: none;
+  font-size: 16px;
+}
+#icon {
+  margin-right: 10px;
+  cursor: pointer;
+}
+.popup-overlay1 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* semi-transparent background */
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Popup Box */
+.popup-box1 {
+  background-color: #fff;
+  padding: 25px 30px;
+  width: 500px;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.3s ease-in-out;
+  font-family: Arial, sans-serif;
+}
+
+/* Close Button (× icon) */
+.popup-close1 {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  font-size: 22px;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+}
+.popup-close1:hover {
+  color: #ff4d4d;
+}
+
+/* Headings */
+.popup-box1 h2 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #222;
+  font-weight: bold;
+}
+
+.popup-box1 p {
+  font-size: 14px;
+  color: #666;
+  margin-top: -10px;
+}
+
+/* Inputs */
+.popup-box1 label {
+  display: block;
+  font-weight: bold;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.popup-box1 input,
+.popup-box1 textarea {
+  background-color: #fcfcfc;
+  border: 1px solid #dcdee1;
+  font-weight: bold;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+.popup-box1 textarea {
+  min-height: 80px;
+}
+
+/* Buttons */
+.popup-buttons1 {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.popup-buttons1 button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  margin-left: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.popup-buttons1 button:first-child {
+  background-color: #007bff;
+  color: white;
+}
+
+.popup-buttons1 button:first-child:hover {
+  background-color: #0056b3;
+}
+
+.popup-buttons1 button:last-child {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.popup-buttons1 button:last-child:hover {
+  background-color: #ccc;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.producttext {
+  width: 100%;
+  padding: 10px 10px 10px 35px;
+  background-color: #fcfcfc;
+  border: 1px solid #dcdee1;
+  font-weight: bold;
+  box-sizing: border-box;
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: separate;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+.product-table th,
+.product-table td {
+  border: none;
+  padding: 6px 6px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.product-table th {
+  background-color: #f5f5f5;
+  color: #333;
+  font-weight: 600;
+}
+
+.product-table img {
+  width: 35px;
+  height: 32px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.action-btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  margin-right: 4px;
+  font-size: 14px;
+}
+
+.action-btn.edit {
+  color: #555;
+}
+.action-btn.edit:hover {
+  color: #007bff;
+}
+
+.action-btn.delete {
+  color: #dc3545;
+}
+.action-btn.delete:hover {
+  color: #a30000;
+}

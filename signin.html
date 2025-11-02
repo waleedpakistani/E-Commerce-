@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In page of E-Commrce</title>
+    <link rel="stylesheet" href="signin.css" />
+  </head>
+  <body>
+    <h1 id="heading">Welcome back</h1>
+    <p id="account-para">Sign in to your admin account</p>
+    <div class="wrap">
+      <label for="email">Email</label>
+      <input type="text" id="email1" />
+      <p id="emailerror1"></p>
+
+      <label for="password">Password</label>
+      <input type="password" id="password1" />
+      <p id="passworderror1"></p>
+      <p id="invaliduser"></p>
+
+      <button id="btn" onclick="ShowWebsite()">Sign In</button>
+    </div>
+    <a id="forget" href="forget.html">Forget your password?</a>
+    <p class="text-base">
+      Do you have an account?
+      <a id="sign-text" href="create.html">Create one</a>
+    </p>
+    <script src="create.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+  </body>
+</html>

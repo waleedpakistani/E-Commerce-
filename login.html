@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to Customer Login Page</title>
+    <link rel="stylesheet" href="login.css" />
+  </head>
+  <body>
+    <section>
+      <div class="head">
+        <h1>Acme Store</h1>
+        <nav>
+          <div class="nav-left">
+            <a href="mainproducts.html">Products</a>
+
+            <a href="cart.html">Cart(0)</a>
+            <a href="order.html">Orders</a>
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="maincreate.html" id="createLink">Create Account</a>
+            <a href="#" id="logoutLink" style="display: none" onclick="logout()"
+              >Logout</a
+            >
+          </div>
+        </nav>
+      </div>
+    </section>
+
+    <section>
+      <h1 class="login">Login</h1>
+      <p class="login-para">
+        Do you have an account?
+        <span style="border-bottom: 1px solid gray">
+          <a href="maincreate.html">Create One</a>
+        </span>
+      </p>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="text" id="email" />
+        <p id="emailerror1" class="error-msg"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" />
+        <p id="passworderror1" class="error-msg"></p>
+      </div>
+
+      <p id="invaliddata" class="error-msg"></p>
+
+      <button id="btn" onclick="LoginCustomerAccount()">Sign In</button>
+    </section>
+
+    <script src="maincreate.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  </body>
+</html>

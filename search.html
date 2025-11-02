@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to Products Page</title>
+    <link rel="stylesheet" href="search.css" />
+  </head>
+  <body>
+    <section>
+      <div class="head">
+        <h1>Acme Store</h1>
+        <nav>
+          <div class="nav-left">
+            <a href="mainproducts.html">Products</a>
+            <a href="search.html">Search</a>
+            <a href="cart.html">Cart(0)</a>
+            <a href="order.html">Orders</a>
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="maincreate.html" id="createLink">Create Account</a>
+            <a href="#" id="logoutLink" style="display: none" onclick="logout()"
+              >Logout</a
+            >
+          </div>
+        </nav>
+      </div>
+    </section>
+    <section>
+      <h2 class="product">Search</h2>
+
+      <div class="filter-container">
+        <div class="search-group">
+          <label for="Search" class="searchlabel">Search</label><br />
+          <input type="text" class="search" placeholder="Search products..." />
+        </div>
+
+        <div class="category-group">
+          <label for="Category" class="category">Category</label><br />
+          <select id="categorySelect" class="category-select">
+            <option value="Category">All</option>
+            <option value="Category">Shoes</option>
+            <option value="Category">Apparel</option>
+            <option value="Category">Accessories</option>
+          </select>
+        </div>
+        <div class="sort-price">
+          <label for="PriceGroup" class="pricesort">Sort</label>
+          <br />
+          <select id="priceSelect" class="price-select">
+            <option value="Category">Price: Low to High</option>
+            <option value="Category">Price: High to Low</option>
+          </select>
+        </div>
+
+        <div class="buttons">
+          <button class="btn">Apply</button>
+          <button class="btn1">Clear</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="flex-container">
+      <div class="wrap">
+        <h3 class="shirtname">Everyday Tee</h3>
+        <img src="cotton-tshirt.png" class="image" />
+        <p class="product-price">$24.50</p>
+        <p class="category-name">Apparel</p>
+        <span class="detail"
+          ><a href="product1.html" style="color: black">Details</a></span
+        >
+        <button id="button">Add to Cart</button>
+      </div>
+
+      <div class="wrap">
+        <h3 class="shirtname">Thermal Hoodie</h3>
+        <img src="cozy-hoodie.png" class="image" />
+        <p class="product-price">$64.00</p>
+        <p class="category-name">Apparel</p>
+        <span class="detail"
+          ><a href="product2.html" style="color: black">Details</a></span
+        >
+        <button id="button1">Add to Cart</button>
+      </div>
+
+      <div class="wrap">
+        <h3 class="shirtname">City Backpack</h3>
+        <img src="colorful-backpack-on-wooden-table.png" class="image" />
+        <p class="product-price">$79.00</p>
+        <p class="category-name1">Accessories</p>
+        <span class="detail"
+          ><a href="product3.html" style="color: black">Details</a></span
+        >
+        <button id="button2">Add to Cart</button>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap2">
+        <h3 class="shirtname">Runner Pro Shoes</h3>
+        <img src="running-shoes1.jpg" class="image" />
+        <p class="product-price">$119.99</p>
+        <p class="category-name">Shoes</p>
+        <span class="detail"
+          ><a href="product4.html" style="color: black">Details</a></span
+        >
+        <button id="button">Add to Cart</button>
+      </div>
+
+      <div class="wrap1">
+        <h3 class="shirtname">Trail Hiker Boot</h3>
+        <img src="hiking-boots-close-up.png" class="image" />
+        <p class="product-price">$149.99</p>
+        <p class="category-name1">Shoes</p>
+        <span class="detail"
+          ><a href="product5.html" style="color: black">Details</a></span
+        >
+        <button id="button1">Add to Cart</button>
+      </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="maincreate.js"></script>
+  </body>
+</html>

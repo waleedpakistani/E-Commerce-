@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orders Fullfill E-Commerce Page</title>
+    <link rel="stylesheet" href="orders.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section>
+      <div class="head">
+        <h1>Admin Panel</h1>
+        <nav>
+          <div class="nav-left">
+            <a href="dashboard.html"
+              ><i class="fas fa-tachometer-alt"></i> Dashboard</a
+            >
+            <a href="products.html"><i class="fas fa-box-open"></i> Products</a>
+            <a href="categories.html"><i class="fas fa-list"></i> Categories</a>
+            <a href="orders.html"
+              ><i class="fas fa-shopping-cart"></i> Orders</a
+            >
+            <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+          </div>
+          <div class="nav-right">
+            <i
+              class="fas fa-right-from-bracket"
+              id="icon"
+              onclick="LogOut()"
+            ></i>
+            Logout
+          </div>
+        </nav>
+      </div>
+    </section>
+
+    <section>
+      <h1 class="orders-heading">Orders</h1>
+      <p class="orders-para">Manage customer orders and fulfillment</p>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="search-container">
+          <i class="fas fa-search" id="searchicon"></i>
+          <input
+            type="text"
+            class="producttext"
+            id="searchInput"
+            placeholder="Search products..."
+            onkeyup="SearchOrders()"
+          />
+          <select id="status-dropdown">
+            <option value="all">All Status</option>
+            <option value="pending">Pending</option>
+
+            <option value="delivered">Delivered</option>
+          </select>
+        </div>
+
+        <table class="product-table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+
+              <th>Customer</th>
+
+              <th>Date</th>
+              <th>Items</th>
+              <th>Total</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="categoryList"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <script src="commonscript.js"></script>
+    <script src="orders.js"></script>
+    <script src="orderdetails.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  </body>
+</html>

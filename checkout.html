@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to Customer Details Page</title>
+    <link rel="stylesheet" href="checkout.css" />
+  </head>
+  <body>
+    <section>
+      <div class="head">
+        <h1>Acme Store</h1>
+        <nav>
+          <div class="nav-left">
+            <a href="mainproducts.html">Products</a>
+
+            <a href="cart.html">Cart(0)</a>
+            <a href="order.html">Orders</a>
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="maincreate.html" id="createLink">Create Account</a>
+            <a href="#" id="logoutLink" style="display: none" onclick="logout()"
+              >Logout</a
+            >
+          </div>
+        </nav>
+      </div>
+    </section>
+
+    <h2 class="order">Place Order</h2>
+    <p class="summary">Order Summary</p>
+
+    <section>
+      <div id="productList" class="product-list"></div>
+    </section>
+
+    <script src="maincreate.js"></script>
+    <script src="checkout.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  </body>
+</html>

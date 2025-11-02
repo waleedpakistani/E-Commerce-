@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orders ORD-001 E-Commerce Page</title>
+    <link rel="stylesheet" href="orderord001.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <section>
+      <div class="head">
+        <h1>Admin Panel</h1>
+        <nav>
+          <div class="nav-left">
+            <a href="dashboard.html"
+              ><i class="fas fa-tachometer-alt"></i> Dashboard</a
+            >
+            <a href="products.html"><i class="fas fa-box-open"></i> Products</a>
+            <a href="categories.html"><i class="fas fa-list"></i> Categories</a>
+            <a href="orders.html"
+              ><i class="fas fa-shopping-cart"></i> Orders</a
+            >
+            <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+          </div>
+          <div class="nav-right">
+            <a href="logout.html"
+              ><i class="fas fa-right-from-bracket"></i> Logout</a
+            >
+          </div>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ORDER TITLE -->
+    <section class="product-section">
+      <h1 class="product">Order ORD-001</h1>
+      <p class="product-text">Placed on 2025-01-15</p>
+      <a href="orders.html">
+        <i class="fas fa-arrow-left" id="arrow-icon"></i>
+      </a>
+      <div class="status-delivered">
+        <button id="btn">Delivered</button>
+      </div>
+    </section>
+
+    <!-- MAIN CONTENT FLEX -->
+    <div class="main-content">
+      <!-- LEFT COLUMN -->
+      <div class="left-column">
+        <!-- Order Items -->
+        <div class="wrap">
+          <i class="fas fa-box"></i>
+          <h3 class="orderitem">Order Items</h3>
+          <img src="diverse-people-listening-headphones.png" class="image" />
+          <h4 class="headphone">Wireless Headphones</h4>
+          <p class="quantity">Quantity: 2</p>
+          <p class="cash">$249.99 each</p>
+          <p class="totalcash">$499.98</p>
+          <hr class="hr" />
+          <p class="total">Subtotal</p>
+          <p class="customercash">$499.98</p>
+          <p class="shipping">Shipping</p>
+          <p class="customershipping">$50.00</p>
+          <p class="tax">Tax</p>
+          <p class="customertax">$0.00</p>
+          <hr class="hr1" />
+          <p class="customertotalamount">Total</p>
+          <p class="totalamount">$549.98</p>
+        </div>
+
+        <!-- Timeline -->
+        <div class="wrap1">
+          <div class="timeline-header">
+            <i class="fa-solid fa-clock"></i>
+            <span>Order Timeline</span>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="circle"></div>
+              <div class="timeline-content">
+                <p class="orderplaced">Order Placed</p>
+                <p class="orderdate">2025-01-15 10:30 AM</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="circle"></div>
+              <div class="timeline-content">
+                <p class="orderprocessing">Processing</p>
+                <p class="processdate">2025-01-15 11:00 AM</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="circle"></div>
+              <div class="timeline-content">
+                <p class="ordershipped">Shipped</p>
+                <p class="shippeddate">2025-01-16 09:00 AM</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="circle"></div>
+              <div class="timeline-content">
+                <p class="orderdeliver">Delivered</p>
+                <p class="deliverdate">2025-01-18 02:30 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div class="right-column">
+        <!-- Status Update -->
+        <div class="wrap2">
+          <h3 class="update">Update Status</h3>
+          <h4 class="order">Order Status</h4>
+          <select id="status-dropdown">
+            <option value="pending">Pending</option>
+
+            <option value="delivered" selected>Delivered</option>
+          </select>
+          <button class="btn">Save Changes</button>
+        </div>
+
+        <!-- Customer Info -->
+        <div class="wrap3">
+          <i class="fas fa-user"></i>
+          <h4 class="customer">Customer</h4>
+          <p class="customername">John Doe</p>
+          <p class="email">john@example.com</p>
+          <p class="content">+1 (555) 123-4567</p>
+        </div>
+
+        <!-- Shipping Address -->
+        <div class="wrap4">
+          <i class="fas fa-map-marker-alt"></i>
+          <h4 class="shippingaddress">Shipping Address</h4>
+          <p class="area">123 Main Street</p>
+          <p class="address">New York, NY 10001</p>
+          <p class="country">United States</p>
+        </div>
+
+        <!-- Payment Info -->
+        <div class="wrap5">
+          <i class="fas fa-credit-card"></i>
+          <h4 class="payment">Payment</h4>
+          <p class="card">Credit Card (**** 4242)</p>
+        </div>
+      </div>
+    </div>
+    <script src="order001.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+  </body>
+</html>

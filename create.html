@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create-Account E-Commerce</title>
+    <link rel="stylesheet" href="create.css" />
+  </head>
+  <body>
+    <section>
+      <h1 id="heading">Create Account</h1>
+      <p id="account-para">Get started with your admin account</p>
+      <div class="wrap">
+        <label for="name" class="set-name">Full Name</label>
+        <input type="text" id="name" />
+        <p id="nameerror"></p>
+
+        <label for="email">Email</label>
+        <input type="text" id="email" />
+        <p id="emailerror"></p>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" />
+        <p id="passworderror"></p>
+
+        <label for="confirmpassword">Confirm Password</label>
+        <input type="password" id="confirmpassword" />
+        <p id="confirmpasserror"></p>
+
+        <button id="btn" onclick="CreateAccount()">Create Account</button>
+      </div>
+      <p class="account">Already have an account?</p>
+      <p id="sign">
+        <a href="signin.html"><i>Sign in</i></a>
+      </p>
+    </section>
+    <script src="create.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+  </body>
+</html>
